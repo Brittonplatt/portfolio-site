@@ -468,9 +468,8 @@ p,li{text-wrap:pretty}
 .btn-light,.org,.sk,.flt{font-weight:600}.org,.flt{letter-spacing:0}
 .btn-light svg{stroke-width:2}
 
-/* headshot placeholder (About) */
-.headshot{margin-top:28px;width:100%;max-width:400px;aspect-ratio:4/5;border:2px dashed rgba(255,255,255,.38);border-radius:var(--r-card);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;color:rgba(255,255,255,.7);font-size:14px;text-align:center}
-.headshot svg{width:44px;height:44px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round}
+/* headshot (About) */
+.headshot{display:block;margin-top:28px;width:100%;max-width:400px;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r-card)}
 @media (max-width:799px){.headshot{max-width:300px;margin-top:20px}}
 
 /* Key facts: same stacked layout at every width, cards at a fixed maximum width */
@@ -528,7 +527,7 @@ body{background-color:var(--bg-light);background-image:linear-gradient(rgba(50,4
 @media (max-width:640px){.ltr-sheet{padding:24px 20px;font-size:15.5px}}
 @media (prefers-reduced-motion:reduce){.ltr,.ltr-sheet,.q-btn svg{transition:none}}
 
-/* About: text block vertically centered beside the headshot placeholder */
+/* About: text block vertically centered beside the headshot */
 @media (min-width:800px){
 #about .two{row-gap:0;align-items:start}
 #about .two>div:first-child{display:contents}
