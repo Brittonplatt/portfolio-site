@@ -218,12 +218,13 @@ $$('.q-btn',qc).forEach(function(b){b.addEventListener('click',function(){
   if(document.readyState==='complete')go();else window.addEventListener('load',go);
 })();
 
-/* copy email */
-var cp=$('#copyBtn');
-cp.addEventListener('click',function(){
-  var t='brittonplatt54@gmail.com';
-  var done=function(){cp.textContent='Copied';setTimeout(function(){cp.textContent='Copy'},1800)};
-  var fb=function(){var r=document.createRange();r.selectNodeContents($('#addr'));var s=getSelection();s.removeAllRanges();s.addRange(r);cp.textContent='Selected'};
-  try{navigator.clipboard.writeText(t).then(done,fb)}catch(_){fb()}
+/* copy email: one button per address */
+document.querySelectorAll('.addr .cp').forEach(function(cp){
+  cp.addEventListener('click',function(){
+    var a=cp.previousElementSibling;
+    var done=function(){cp.textContent='Copied';setTimeout(function(){cp.textContent='Copy'},1800)};
+    var fb=function(){var r=document.createRange();r.selectNodeContents(a);var s=getSelection();s.removeAllRanges();s.addRange(r);cp.textContent='Selected'};
+    try{navigator.clipboard.writeText(a.textContent).then(done,fb)}catch(_){fb()}
+  });
 });
 })();
