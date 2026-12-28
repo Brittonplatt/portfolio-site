@@ -460,3 +460,9 @@ main h2 .m{color:var(--crystal)}
 .art-foot{padding:48px 0 56px;display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;align-items:center;border-top:1px solid var(--line-light);margin-top:72px;color:var(--ink-muted);font-size:14px}
 .art-foot a{color:var(--ink)}
 @media (max-width:480px){.sp-btns .btn{flex:1 1 100%}.sp-text p{font-size:16px}.sp-text blockquote{padding-left:14px}}
+
+/* text with a photo beside it; stacked on small screens */
+.split{display:grid;gap:32px}
+.split>div{min-width:0}
+.split-img{display:block;width:100%;height:auto;border-radius:2px}
+@media (min-width:900px){.split{grid-template-columns:1fr 1fr;gap:48px;align-items:center}}

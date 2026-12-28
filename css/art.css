@@ -434,3 +434,9 @@ main h2 .m{color:var(--crystal)}
 .gal,.gal.film{columns:2;column-gap:28px}
 .gal .gi{margin:0 0 28px}
 @media (max-width:700px){.gal,.gal.film{columns:1}.gal .gi,.gal.film .gi,.gal:not(.film) .gi{margin-bottom:20px;--fw:0}.gal:not(.film) .gi figcaption{font-size:14px;padding:36px 16px 14px}}
+
+/* text with a photo beside it; stacked on small screens */
+.split{display:grid;gap:32px}
+.split>div{min-width:0}
+.split-img{display:block;width:100%;height:auto;border-radius:var(--r-img)}
+@media (min-width:900px){.split{grid-template-columns:1fr 1fr;gap:48px;align-items:center}}
