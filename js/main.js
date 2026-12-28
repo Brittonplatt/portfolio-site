@@ -168,6 +168,7 @@ $$('.flt').forEach(function(b){b.addEventListener('click',function(){
 
 /* accordions */
 function acc(root,single){
+  if(!root)return;
   $$('.acc-i',root).forEach(function(it){
     var b=$('button',it);
     b.addEventListener('click',function(){
