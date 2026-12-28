@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Playfair+Display:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="css/style.css?v=2026122801">
+<link rel="stylesheet" href="css/style.css?v=2026122803">
 </head>
 <body>
 <header>
@@ -357,6 +357,13 @@
 </section>
 </main>
 
-<script src="js/main.js?v=2026122802"></script>
+<dialog class="mail-pick" id="mailPick" aria-labelledby="mailPickT">
+  <h2 id="mailPickT">Which email would you like to use?</h2>
+  <p>Your email app will open with the address filled in.</p>
+  <a class="mail-opt" href="mailto:brittonplatt54@gmail.com"><b>Gmail</b><span>brittonplatt54@gmail.com</span></a>
+  <a class="mail-opt" href="mailto:brittonplatt@icloud.com"><b>iCloud</b><span>brittonplatt@icloud.com</span></a>
+  <button type="button" class="mail-x">Cancel</button>
+</dialog>
+<script src="js/main.js?v=2026122803"></script>
 </body>
 </html>

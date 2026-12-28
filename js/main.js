@@ -227,4 +227,19 @@ document.querySelectorAll('.addr .cp').forEach(function(cp){
     try{navigator.clipboard.writeText(a.textContent).then(done,fb)}catch(_){fb()}
   });
 });
+/* email links open a box to choose Gmail or iCloud; without script they go straight to Gmail */
+var pick=$('#mailPick');
+if(pick&&pick.showModal){
+  document.querySelectorAll('a[href^="mailto:"]').forEach(function(a){
+    if(pick.contains(a)){a.addEventListener('click',function(){pick.close()});return}
+    a.setAttribute('aria-haspopup','dialog');
+    a.addEventListener('click',function(e){e.preventDefault();pick.showModal()});
+  });
+  pick.querySelector('.mail-x').addEventListener('click',function(){pick.close()});
+  pick.addEventListener('click',function(e){
+    if(e.target!==pick)return;
+    var r=pick.getBoundingClientRect();
+    if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)pick.close();
+  });
+}
 })();
