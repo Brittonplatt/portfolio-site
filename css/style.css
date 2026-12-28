@@ -477,6 +477,9 @@ p,li{text-wrap:pretty}
 .two.kf{grid-template-columns:minmax(0,1fr);gap:28px;align-items:start}
 .two.kf .stack{width:100%;max-width:none;justify-self:stretch;margin-inline:auto;grid-template-columns:minmax(0,1fr);align-items:stretch}
 @media (min-width:800px){.two.kf .stack{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}.two.kf .diploma{height:100%}.two.kf .dip-ph{flex:1;aspect-ratio:auto;min-height:220px}}
+/* Certificate card: full-width row under the facts and diploma */
+.cert{padding:16px;display:grid;gap:14px}.cert a{display:block}.cert img{display:block;width:100%;height:auto;border-radius:12px}.cert figcaption{display:flex;flex-direction:column;gap:2px;padding:0 6px 4px}.cert figcaption b{font:600 18px/1.25 var(--f-head);letter-spacing:-.01em}.cert figcaption span{font-size:14px;color:var(--ink-muted)}
+@media (min-width:800px){.two.kf .cert{grid-column:1/-1;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:32px;align-items:center}.two.kf .cert figcaption b{font-size:26px;margin-bottom:6px}.two.kf .cert figcaption span{font-size:16px}}
 
 /* Tools cards: dealt in with a flip, a light sweep, then a cursor-following spotlight and tilt */
 .tools{perspective:1100px}
